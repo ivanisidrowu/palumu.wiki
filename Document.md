@@ -22,6 +22,7 @@ set a FloatingViewListener to get callbacks from helper, the most important part
 ### Functions
 * ```onViewDragged(isVisible: Boolean)```: callback function for listening floating view moved.
 * ```getTargetView()```: a function to return a target view for FloatingViewHelper. The usage could be found in sample APP.
+* ```isViewOverCovered(target: View?)```: decide if a view is over-covered. You may decide the logic. 
 ## ScalablePageFrame
 ### Properties
 * ```headView```: upper part of the UI
